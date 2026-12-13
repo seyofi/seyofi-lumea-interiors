@@ -19,7 +19,7 @@
 .trust-bar { background: var(--brand); color: var(--on-brand); position: relative; z-index: 4; }
 .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; padding-block: 26px; text-align: center; }
 .trust-item { display: grid; gap: 4px; }
-.trust-item strong { font: 700 1.5rem 'Jost', var(--body); color: var(--accent); }
+.trust-item strong { font: 700 1.5rem 'Jost', var(--body); color: var(--accent); direction: ltr; unicode-bidi: isolate; }
 .trust-item span { font-size: .84rem; color: #E9DCCB; }
 @media (max-width: 720px) { .trust-grid { grid-template-columns: repeat(2, 1fr); } }
 
