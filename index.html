@@ -10,6 +10,12 @@
 <link rel="stylesheet" href="kit/fonts/fonts.css">
 <link rel="stylesheet" href="kit/base.css">
 <link rel="stylesheet" href="theme.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.169.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/"
+} }
+</script>
 </head>
 <body>
 <a class="skip" href="#portfolio">انتقل إلى معرض الأعمال</a>
@@ -185,6 +191,27 @@
     </div>
   </section>
 
+  <section class="section" id="showcase">
+    <div class="wrap">
+      <div class="showcase-grid" data-reveal>
+        <div class="showcase-text">
+          <span class="label">مشروع كامل</span>
+          <h2>من غرفة واحدة إلى بيت متكامل</h2>
+          <p class="lead">هذا نموذج فيلا كاملة صممناها بالتفصيل — من واجهتها الخارجية إلى أرضيتها الداخلية ومحيطها. اسحب لتدوّره وتفحّص كل زاوية.</p>
+        </div>
+        <div class="showcase-scene-box scene">
+          <div id="three-casa" class="three-casa" data-colors="#7A3F28,#F3E6D8,#C98A3F,#2B1A08"></div>
+          <svg class="scene-fallback" viewBox="0 0 200 160" role="img" aria-label="فيلا كاملة">
+            <rect width="200" height="160" fill="#F1E6D7"/>
+            <polygon points="30,90 100,40 170,90" fill="#7A3F28"/>
+            <rect x="45" y="90" width="110" height="55" fill="#FAF5EE" stroke="#2B211B" stroke-width="2"/>
+          </svg>
+        </div>
+        <p class="scene-caption">نموذج ثلاثي الأبعاد تفاعلي بالكامل — اسحب لتدويره</p>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
       <div class="deal" data-reveal>
@@ -249,5 +276,6 @@
 
 <script src="kit/kit.js"></script>
 <script src="kit/scene.js"></script>
+<script type="module" src="kit/three-casa.js"></script>
 </body>
 </html>

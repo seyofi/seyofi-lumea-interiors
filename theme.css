@@ -74,6 +74,21 @@
 .deal p { color: #EEDFCB; margin-top: 8px; }
 .deal .btn { background: var(--on-brand); color: var(--brand); border-color: var(--on-brand); }
 
+/* 3D house showcase: modeled in Blender from a real architectural asset */
+.showcase-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(28px, 5vw, 56px); align-items: center; }
+.showcase-text .label { display: inline-block; background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: .85rem; padding: 5px 14px; border-radius: 999px; margin-bottom: 14px; }
+.showcase-text h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+.showcase-text .lead { color: var(--muted); margin-top: 14px; font-size: 1.05rem; max-width: 42ch; }
+.showcase-scene-box { position: relative; aspect-ratio: 4/3; border-radius: 28px; overflow: hidden; background: var(--soft); cursor: grab; }
+.showcase-scene-box:active { cursor: grabbing; }
+.three-casa { position: absolute; inset: 0; width: 100%; height: 100%; }
+.three-casa canvas { display: block; width: 100% !important; height: 100% !important; }
+.showcase-scene-box::after { content: 'جارٍ تحميل النموذج…'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--muted); font: 500 .9rem 'Jost', var(--body); transition: opacity .3s; pointer-events: none; }
+.showcase-scene-box.has-gl::after { opacity: 0; }
+.showcase-scene-box.no-gl::after { content: none; }
+.showcase-grid .scene-caption { grid-column: 1 / -1; text-align: center; font-size: .86rem; color: var(--muted); margin-top: -8px; }
+@media (max-width: 780px) { .showcase-grid { grid-template-columns: 1fr; text-align: center; } .showcase-text .lead { margin-inline: auto; } }
+
 /* build CTA */
 .build { background: var(--soft); border-radius: 28px; padding: clamp(28px, 5vw, 48px); text-align: center; }
 .build .price-tag { font: 700 1.6rem 'Jost', var(--body); color: var(--brand); margin: 14px 0 22px; }
